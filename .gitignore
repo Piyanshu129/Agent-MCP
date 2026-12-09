@@ -1,0 +1,20 @@
+# dependencies and builds
+node_modules/
+dist/
+coverage/
+
+# secrets: never commit real keys
+.env
+.env.*
+!.env.example
+
+# local data (post history, schedule queue)
+Server/data/
+mcp.config.json
+!mcp.config.example.json
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.log

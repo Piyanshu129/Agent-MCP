@@ -1,0 +1,15 @@
+{
+  "servers": {
+    "social": {
+      "type": "http",
+      "url": "http://localhost:3000/mcp",
+      "headers": { "Authorization": "Bearer ${MCP_AUTH_TOKEN}" }
+    },
+    "social-stdio": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["../Server/dist/index.js", "--stdio"],
+      "env": { "DRY_RUN": "true" }
+    }
+  }
+}
