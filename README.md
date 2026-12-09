@@ -6,10 +6,10 @@ Started in 2025 as a learning project, rebuilt in v2 for the current MCP spec.
 
 ```
 ┌──────────────────────┐   Streamable HTTP or stdio   ┌───────────────────────────┐
-│  Client (agent)      │ ─────────────────────────────► │  Server (MCP)             │
+│  Client (agent)      │ ───────────────────────────► │  Server (MCP)             │
 │  Gemini / Claude /   │   tools · resources ·        │  create_post, threads,    │
 │  OpenAI / Ollama     │   prompts · elicitation      │  schedule, delete, history│
-│  multi-server hub    │ ◄───────────────────────────── │  approval via elicitation │
+│  multi-server hub    │ ◄─────────────────────────── │  approval via elicitation │
 └──────────────────────┘     "approve this post?"     └─────────────┬─────────────┘
          ▲                                                          │ X API v2
          │ also works with Claude Desktop, Claude Code, Cursor…     ▼
